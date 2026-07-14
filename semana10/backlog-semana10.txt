@@ -1,0 +1,9 @@
+Como ciudadano quiero reportar un problema en mi barrio para que sea atendido rápidamente.
+
+Como administrador quiero revisar los reportes recibidos para validar la información antes de publicarla.
+
+Como coordinador quiero recibir una notificación cuando llegue un nuevo reporte para darle seguimiento.
+
+Como líder comunitario quiero consultar los reportes registrados para conocer las necesidades del sector.
+
+ciudadano quiero consultar el estado de mi reporte para saber si ya fue gestionado.

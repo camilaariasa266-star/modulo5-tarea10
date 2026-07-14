@@ -1,0 +1,12 @@
+¿Qué evento activa el flujo?
+
+Cuando se asigna un reporte a un miembro del equipo.
+
+¿Qué mensaje se enviaría a Telegram?
+
+"Tienes un nuevo caso asignado. Revisa la plataforma para más detalles."
+
+¿Qué información no debería enviarse por seguridad?
+
+No se deben enviar archivos privados, documentos de identidad, números telefónicos, direcciones
+ de vivienda ni credenciales de acceso.
